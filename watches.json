@@ -25,7 +25,7 @@
   },
   {
     "id": 4,
-    "name": "Fitbit Versa 4",
+    "name": "Fitbit Versa 4 - git",
     "price": 229,
     "brand": "Fitbit",
     "features": ["Stress Management", "Daily Readiness", "GPS"],
@@ -33,7 +33,7 @@
   },
   {
     "id": 5,
-    "name": "Huawei Watch GT 4",
+    "name": "Huawei Watch GT 4 - git",
     "price": 249,
     "brand": "Huawei",
     "features": ["Long Battery Life", "AI Fitness Coach", "SpO2"],
